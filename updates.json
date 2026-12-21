@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "game": "fengshen",
+  "latest": "v1.3.7",
+  "releases": [
+    {
+      "version": "v1.3.7",
+      "date": "2026-12-20",
+      "pck": "fengshen-1.3.7.pck",
+      "size": 424595672,
+      "sha256": "7cf73448b65c7468739d7e3071091d7dc025c6c33dc8d207c573d1f699e2a19d",
+      "note": "1.3.7 明文 pck，供 iOS 启动器自动更新"
+    }
+  ]
+}
