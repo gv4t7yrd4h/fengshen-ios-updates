@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "game": "fengshen",
-  "latest": "v1.3.8",
+  "latest": "v1.3.15",
   "releases": [
     {
-      "version": "v1.3.8",
-      "date": "2026-12-21",
-      "asset": "fengshen-1.3.8.pck",
-      "size": 424621976,
-      "sha256": "ec5785f52ed0498c37ce16616290b4469b1d356f79a6b5ee08e0f9195b8cbb8c",
-      "url": "https://github.com/gv4t7yrd4h/fengshen-ios-updates/releases/download/v1.3.8/fengshen-1.3.8.pck",
+      "version": "v1.3.15",
+      "date": "2026-12-24",
+      "asset": "fengshen-1.3.15.pck",
+      "size": 431563744,
+      "sha256": "730a781d65c9f344770b55cdc60be14c7ea28488d1063c1d011a7d532c4069de",
+      "url": "https://github.com/gv4t7yrd4h/fengshen-ios-updates/releases/download/v1.3.15/fengshen-1.3.15.pck",
       "note": "plaintext pck for iOS launcher auto-update"
     }
   ]
